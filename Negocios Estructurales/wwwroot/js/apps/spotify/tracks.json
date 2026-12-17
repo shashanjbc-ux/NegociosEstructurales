@@ -1,0 +1,32 @@
+{
+  "Pop": [
+    {"title":"Blinding Lights","artist":"The Weeknd"},{"title":"Levitating","artist":"Dua Lipa"},{"title":"Shape of You","artist":"Ed Sheeran"},{"title":"Rolling in the Deep","artist":"Adele"},{"title":"Viva La Vida","artist":"Coldplay"},{"title":"Anti-Hero","artist":"Taylor Swift"},{"title":"Flowers","artist":"Miley Cyrus"},{"title":"Bad Romance","artist":"Lady Gaga"},{"title":"As It Was","artist":"Harry Styles"},{"title":"Watermelon Sugar","artist":"Harry Styles"}
+  ],
+  "Rock": [
+    {"title":"Bohemian Rhapsody","artist":"Queen"},{"title":"In the End","artist":"Linkin Park"},    {"title":"505","artist":"Arctic Monkeys"},{"title":"Smells Like Teen Spirit","artist":"Nirvana"},{"title":"Sweet Child O' Mine","artist":"Guns N' Roses"},{"title":"Dream On","artist":"Aerosmith"},{"title":"Seven Nation Army","artist":"The White Stripes"},{"title":"Back in Black","artist":"AC/DC"},{"title":"Livin' on a Prayer","artist":"Bon Jovi"},{"title":"Everlong","artist":"Foo Fighters"}
+  ],
+  "Latino": [
+    {"title":"Despacito","artist":"Luis Fonsi"},{"title":"Tití Me Preguntó","artist":"Bad Bunny"},{"title":"Hips Don't Lie","artist":"Shakira"},{"title":"Danza Kuduro","artist":"Don Omar"},{"title":"La Bicicleta","artist":"Carlos Vives"},{"title":"Bailando","artist":"Enrique Iglesias"},{"title":"Vivir Mi Vida","artist":"Marc Anthony"},{"title":"Provenza","artist":"KAROL G"},{"title":"Gasolina","artist":"Daddy Yankee"},{"title":"Eres","artist":"Café Tacvba"}
+  ],
+  "Hip-Hop y R&B": [
+    {"title":"Lose Yourself","artist":"Eminem"},{"title":"God's Plan","artist":"Drake"},{"title":"HUMBLE.","artist":"Kendrick Lamar"},{"title":"SICKO MODE","artist":"Travis Scott"},{"title":"Empire State of Mind","artist":"JAY-Z"},{"title":"No Scrubs","artist":"TLC"},{"title":"Crazy in Love","artist":"Beyoncé"},{"title":"The Next Episode","artist":"Dr. Dre"},{"title":"Sunflower","artist":"Post Malone"},{"title":"Killing Me Softly","artist":"Fugees"}
+  ],
+  "Electrónica": [
+    {"title":"Wake Me Up","artist":"Avicii"},{"title":"Get Lucky","artist":"Daft Punk"},{"title":"Alone","artist":"Marshmello"},{"title":"Titanium","artist":"David Guetta"},{"title":"Clarity","artist":"Zedd"},{"title":"One More Time","artist":"Daft Punk"},{"title":"Levels","artist":"Avicii"},{"title":"Animals","artist":"Martin Garrix"},{"title":"Scary Monsters and Nice Sprites","artist":"Skrillex"},{"title":"Strobe","artist":"deadmau5"}
+  ],
+  "Indie y Alternativa": [
+    {"title":"Take Me Out","artist":"Franz Ferdinand"},{"title":"Feel Good Inc.","artist":"Gorillaz"},{"title":"Somebody That I Used to Know","artist":"Gotye"},{"title":"Electric Feel","artist":"MGMT"},{"title":"The Less I Know the Better","artist":"Tame Impala"},{"title":"Dog Days Are Over","artist":"Florence + The Machine"},{"title":"Pumped Up Kicks","artist":"Foster the People"},{"title":"Kids","artist":"MGMT"},{"title":"Little Talks","artist":"Of Monsters and Men"},{"title":"R U Mine?","artist":"Arctic Monkeys"}
+  ],
+  "Clásica": [
+    {"title":"Clair de Lune","artist":"Claude Debussy"},{"title":"Für Elise","artist":"Ludwig van Beethoven"},{"title":"The Four Seasons: Spring","artist":"Antonio Vivaldi"},{"title":"Nocturne in E-flat major, Op. 9 No. 2","artist":"Frédéric Chopin"},{"title":"Canon in D","artist":"Johann Pachelbel"},{"title":"Eine kleine Nachtmusik","artist":"Wolfgang Amadeus Mozart"},{"title":"Gymnopédie No. 1","artist":"Erik Satie"},{"title":"Moonlight Sonata","artist":"Ludwig van Beethoven"},{"title":"The Blue Danube","artist":"Johann Strauss II"},{"title":"Ride of the Valkyries","artist":"Richard Wagner"}
+  ],
+  "Jazz y Blues": [
+    {"title":"What a Wonderful World","artist":"Louis Armstrong"},{"title":"Take Five","artist":"The Dave Brubeck Quartet"},{"title":"Feeling Good","artist":"Nina Simone"},{"title":"The Thrill Is Gone","artist":"B.B. King"},{"title":"So What","artist":"Miles Davis"},{"title":"At Last","artist":"Etta James"},{"title":"Autumn Leaves","artist":"Cannonball Adderley"},{"title":"I'd Rather Go Blind","artist":"Etta James"},{"title":"My Favorite Things","artist":"John Coltrane"},{"title":"Ain't No Sunshine","artist":"Bill Withers"}
+  ],
+  "Reggae y Ska": [
+    {"title":"Three Little Birds","artist":"Bob Marley & The Wailers"},{"title":"Could You Be Loved","artist":"Bob Marley & The Wailers"},{"title":"Is This Love","artist":"Bob Marley & The Wailers"},{"title":"Red Red Wine","artist":"UB40"},{"title":"Kingston Town","artist":"UB40"},{"title":"Santeria","artist":"Sublime"},{"title":"Rude","artist":"MAGIC!"},{"title":"I Shot the Sheriff","artist":"Bob Marley & The Wailers"},{"title":"The Impression That I Get","artist":"The Mighty Mighty Bosstones"},{"title":"Pressure Drop","artist":"Toots & The Maytals"}
+  ],
+  "Folk y Country": [
+    {"title":"Take Me Home, Country Roads","artist":"John Denver"},{"title":"Jolene","artist":"Dolly Parton"},{"title":"Ring of Fire","artist":"Johnny Cash"},{"title":"The Sound of Silence","artist":"Simon & Garfunkel"},{"title":"Fast Car","artist":"Tracy Chapman"},{"title":"Wagon Wheel","artist":"Darius Rucker"},{"title":"Tennessee Whiskey","artist":"Chris Stapleton"},{"title":"Landslide","artist":"Fleetwood Mac"},{"title":"Hotel California","artist":"Eagles"},{"title":"Hallelujah","artist":"Jeff Buckley"}
+  ]
+}

@@ -1,0 +1,156 @@
+@page
+@model Negocios_Estructurales.Pages.EmpresaModel
+@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html lang="es" data-theme="dark">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Negocios Estructurales | Soluciones</title>
+    <link rel="stylesheet" href="~/css/theme/theme.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/empresa/empresa.css" asp-append-version="true" />
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <span class="logo-dot"></span> NEGOCIOS ESTRUCTURALES
+        </div>
+        <nav class="nav-actions">
+            <a href="/" class="btn-ghost" title="Volver a la llamada inicial">
+                📞 Teléfono
+            </a>
+            <button id="sparkBtn" class="btn-ghost" title="Cambia el enfoque dinámico">
+                ⚡ Pulso Creativo
+            </button>
+            <button id="themeToggle" class="btn-theme" aria-label="Cambiar tema">
+                ☀️ Modo Claro
+            </button>
+        </nav>
+    </header>
+
+    <main class="container">
+        <!-- HERO -->
+        <section class="hero">
+            <span class="badge">ESTUDIO DE INNOVACIÓN DIGITAL</span>
+            <h1 id="heroTitle">Ideas audaces convertidas en software real.</h1>
+            <p id="heroSubtitle">
+                Diseñamos herramientas rápidas, interfaces memorables y sistemas a medida sin complicaciones innecesarias.
+            </p>
+            <div class="hero-buttons">
+                <a href="#folletos" class="btn-primary">Explorar Folletos</a>
+                <button id="randomIdeaBtn" class="btn-secondary">🎲 Sorpréndeme</button>
+            </div>
+        </section>
+
+        <!-- FOLLETOS DE PRESENTACIÓN -->
+        <section id="folletos" class="cards-grid">
+            <article class="brochure-card" data-index="0">
+                <div class="card-top">
+                    <span class="card-tag">01 · WEB & APPS</span>
+                    <span class="card-icon">🚀</span>
+                </div>
+                <h2>Desarrollo a Medida</h2>
+                <p>Plataformas web ultrarrápidas construidas desde cero según las reglas de tu negocio.</p>
+                <button class="btn-card" onclick="openBrochure(0)">Abrir folleto →</button>
+            </article>
+
+            <article class="brochure-card" data-index="1">
+                <div class="card-top">
+                    <span class="card-tag">02 · AUTOMATIZACIÓN</span>
+                    <span class="card-icon">⚙️</span>
+                </div>
+                <h2>Flujos Inteligentes</h2>
+                <p>Eliminamos tareas repetitivas conectando tus procesos con lógica automatizada.</p>
+                <button class="btn-card" onclick="openBrochure(1)">Abrir folleto →</button>
+            </article>
+
+            <article class="brochure-card" data-index="2">
+                <div class="card-top">
+                    <span class="card-tag">03 · EXPERIENCIA</span>
+                    <span class="card-icon">🎨</span>
+                </div>
+                <h2>Diseño Interactivo</h2>
+                <p>Interfaces vivas con animaciones fluidas que atrapan a tus clientes desde el primer clic.</p>
+                <button class="btn-card" onclick="openBrochure(2)">Abrir folleto →</button>
+            </article>
+        </section>
+
+        <!-- MÉTRICAS ANIMADAS -->
+        <section class="stats-strip" aria-label="Indicadores clave">
+            <div class="stat-card">
+                <span class="stat-number" data-target="100" data-suffix="%">0%</span>
+                <span class="stat-label">Enfoque a medida</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number" data-target="3" data-suffix="x">0x</span>
+                <span class="stat-label">Más velocidad de entrega</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number" data-target="24" data-suffix="/7">0/7</span>
+                <span class="stat-label">Arquitectura activa</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number" data-target="0" data-suffix=" relleno">0</span>
+                <span class="stat-label">Solo lo esencial</span>
+            </div>
+        </section>
+
+        <!-- PILARES INTERACTIVOS -->
+        <section class="pillars-section">
+            <div class="section-header">
+                <span class="badge">NUESTRA ESTRUCTURA</span>
+                <h2>Cómo construimos cada proyecto</h2>
+            </div>
+
+            <div class="pillar-tabs" role="tablist">
+                <button class="pillar-tab active" data-pillar="0">01 · Cimientos</button>
+                <button class="pillar-tab" data-pillar="1">02 · Dinamismo</button>
+                <button class="pillar-tab" data-pillar="2">03 · Evolución</button>
+            </div>
+
+            <div class="pillar-panel" id="pillarPanel">
+                <div class="pillar-info">
+                    <span id="pillarTag" class="card-tag">FASE INICIAL</span>
+                    <h3 id="pillarTitle">Estructura limpia y sin peso extra</h3>
+                    <p id="pillarDesc">
+                        Arrancamos definiendo exactamente lo que tu empresa necesita mostrar y resolver, eliminando módulos innecesarios que frenan la experiencia.
+                    </p>
+                </div>
+                <div class="pillar-highlights" id="pillarHighlights">
+                    <div class="highlight-chip">⚡ Carga instantánea</div>
+                    <div class="highlight-chip">🎯 Claridad visual</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- CIERRE CENTRADO -->
+    <footer class="adventure-footer">
+        <div class="adventure-divider"></div>
+        <p class="adventure-kicker">EL SIGUIENTE PASO EMPIEZA AQUÍ</p>
+        <h2 id="adventureText" class="adventure-text" title="Haz clic para activar energía">
+            Bienvenido a la aventura
+        </h2>
+    </footer>
+
+    <!-- Folleto expandible (Modal) -->
+    <div id="brochureModal" class="modal-backdrop" aria-hidden="true">
+        <div class="modal-box">
+            <button id="closeModal" class="modal-close" aria-label="Cerrar">&times;</button>
+            <span id="modalTag" class="badge"></span>
+            <h2 id="modalTitle"></h2>
+            <p id="modalDesc" class="modal-desc"></p>
+            <ul id="modalPoints" class="modal-list"></ul>
+            <div class="modal-footer">
+                <span id="modalTime" class="time-pill"></span>
+                <button class="btn-primary" onclick="closeBrochure()">Entendido</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="~/js/theme/theme.js" asp-append-version="true"></script>
+    <script src="~/js/empresa/empresa.js" asp-append-version="true"></script>
+</body>
+</html>
